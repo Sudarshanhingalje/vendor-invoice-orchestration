@@ -1,0 +1,7 @@
+{
+  "name": "vendor-invoice-orchestration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-agent vendor invoice workflow for n8n (demo)",
+  "scripts": { "test": "node --test tests/workflow.test.js" }
+}

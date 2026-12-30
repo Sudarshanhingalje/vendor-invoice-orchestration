@@ -1,0 +1,9 @@
+{
+  "invoiceNo": "INV-1",
+  "vendorId": "V9999",
+  "gstin": "27AAAAA0000A1Z5",
+  "amount": 1000,
+  "taxRate": 18,
+  "tax": 180,
+  "total": 1180
+}
